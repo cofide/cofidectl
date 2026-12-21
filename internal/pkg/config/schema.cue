@@ -64,7 +64,7 @@
 #AttestationPolicy: {
 	id?: string
 	name!: string
-	#APKubernetes | #APStatic | #APTPMNode
+	#APKubernetes... | #APStatic... | #APTPMNode...
 }
 
 #APKubernetes: {
